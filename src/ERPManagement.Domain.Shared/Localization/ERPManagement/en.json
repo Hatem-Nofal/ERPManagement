@@ -16,5 +16,16 @@
     "Permission:Projects.ManageMembers": "Manage project members",
     "Permission:Projects.Complete": "Complete projects",
     "Permission:Projects.Reopen": "Reopen projects"
+    ,"Menu:Activities": "Activities"
+    ,"Activities": "Activities"
+    ,"NoActivities": "No activities have been created yet."
+    ,"Permission:Activities": "Activity management"
+    ,"Permission:Activities.Create": "Create activities"
+    ,"Permission:Activities.Edit": "Edit activities"
+    ,"Permission:Activities.Delete": "Delete activities"
+    ,"Permission:Activities.Assign": "Assign activities"
+    ,"Permission:Activities.UpdateProgress": "Update activity progress"
+    ,"Permission:Activities.Complete": "Complete activities"
+    ,"Permission:Activities.ViewAll": "View all activities"
   }
 }

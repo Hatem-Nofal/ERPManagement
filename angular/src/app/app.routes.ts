@@ -13,6 +13,12 @@ export const APP_ROUTES: Routes = [
     loadComponent: () => import('./projects/project-list.component').then(c => c.ProjectListComponent),
   },
   {
+    path: 'activities',
+    canActivate: [authGuard, permissionGuard],
+    data: { requiredPolicy: 'ERPManagement.Activities' },
+    loadComponent: () => import('./activities/activity-list.component').then(c => c.ActivityListComponent),
+  },
+  {
     path: 'account',
     loadChildren: () => import('@abp/ng.account').then(c => c.createRoutes()),
   },

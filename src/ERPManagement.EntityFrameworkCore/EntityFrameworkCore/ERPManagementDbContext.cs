@@ -15,6 +15,7 @@ using Volo.Abp.OpenIddict.EntityFrameworkCore;
 using Volo.Abp.TenantManagement;
 using Volo.Abp.TenantManagement.EntityFrameworkCore;
 using ERPManagement.Projects;
+using ERPManagement.Activities;
 
 namespace ERPManagement.EntityFrameworkCore;
 
@@ -28,6 +29,11 @@ public class ERPManagementDbContext :
 {
     public DbSet<Project> Projects { get; set; }
     public DbSet<ProjectMember> ProjectMembers { get; set; }
+    public DbSet<ProjectActivity> Activities { get; set; }
+    public DbSet<ActivityAssignment> ActivityAssignments { get; set; }
+    public DbSet<ActivityComment> ActivityComments { get; set; }
+    public DbSet<ActivityHistory> ActivityHistories { get; set; }
+    public DbSet<ActivityAttachment> ActivityAttachments { get; set; }
 
 
     #region Entities from the modules
@@ -81,6 +87,7 @@ public class ERPManagementDbContext :
         builder.ConfigureTenantManagement();
         builder.ConfigureBlobStoring();
         builder.ConfigureProjectManagement();
+        builder.ConfigureActivityManagement();
 
         /* Configure your own tables/entities inside here */
 

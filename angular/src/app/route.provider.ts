@@ -23,5 +23,13 @@ function configureRoutes() {
         requiredPolicy: 'ERPManagement.Projects',
         layout: eLayoutType.application,
       },
+      {
+        path: '/activities',
+        name: '::Menu:Activities',
+        iconClass: 'fas fa-list-check',
+        order: 3,
+        requiredPolicy: 'ERPManagement.Activities',
+        layout: eLayoutType.application,
+      },
   ]);
 }

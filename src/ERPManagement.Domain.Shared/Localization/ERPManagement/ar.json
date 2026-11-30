@@ -49,5 +49,16 @@
     "Permission:Projects.ManageMembers": "إدارة أعضاء المشروع",
     "Permission:Projects.Complete": "إكمال المشاريع",
     "Permission:Projects.Reopen": "إعادة فتح المشاريع"
+    ,"Menu:Activities": "الأنشطة"
+    ,"Activities": "الأنشطة"
+    ,"NoActivities": "لم يتم إنشاء أي أنشطة بعد."
+    ,"Permission:Activities": "إدارة الأنشطة"
+    ,"Permission:Activities.Create": "إنشاء الأنشطة"
+    ,"Permission:Activities.Edit": "تعديل الأنشطة"
+    ,"Permission:Activities.Delete": "حذف الأنشطة"
+    ,"Permission:Activities.Assign": "تعيين الأنشطة"
+    ,"Permission:Activities.UpdateProgress": "تحديث تقدم النشاط"
+    ,"Permission:Activities.Complete": "إكمال الأنشطة"
+    ,"Permission:Activities.ViewAll": "عرض جميع الأنشطة"
   }
 }

@@ -18,6 +18,14 @@ public class ERPManagementPermissionDefinitionProvider : PermissionDefinitionPro
         projects.AddChild(ERPManagementPermissions.Projects.ManageMembers, L("Permission:Projects.ManageMembers"));
         projects.AddChild(ERPManagementPermissions.Projects.Complete, L("Permission:Projects.Complete"));
         projects.AddChild(ERPManagementPermissions.Projects.Reopen, L("Permission:Projects.Reopen"));
+        var activities = myGroup.AddPermission(ERPManagementPermissions.Activities.Default, L("Permission:Activities"));
+        activities.AddChild(ERPManagementPermissions.Activities.Create, L("Permission:Activities.Create"));
+        activities.AddChild(ERPManagementPermissions.Activities.Edit, L("Permission:Activities.Edit"));
+        activities.AddChild(ERPManagementPermissions.Activities.Delete, L("Permission:Activities.Delete"));
+        activities.AddChild(ERPManagementPermissions.Activities.Assign, L("Permission:Activities.Assign"));
+        activities.AddChild(ERPManagementPermissions.Activities.UpdateProgress, L("Permission:Activities.UpdateProgress"));
+        activities.AddChild(ERPManagementPermissions.Activities.Complete, L("Permission:Activities.Complete"));
+        activities.AddChild(ERPManagementPermissions.Activities.ViewAll, L("Permission:Activities.ViewAll"));
     }
 
     private static LocalizableString L(string name)
