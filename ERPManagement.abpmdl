@@ -1,0 +1,114 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "5.6.1",
+      "isInstalled": true,
+      "creationTime": "11/30/2026 13:12:54 +00:00"
+    },
+    "Volo.Abp.Account": {
+      "version": "10.6.1",
+      "isInstalled": true,
+      "creationTime": "11/30/2026 13:12:54 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "10.6.1",
+      "isInstalled": true,
+      "creationTime": "11/30/2026 13:12:54 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "10.6.1",
+      "isInstalled": true,
+      "creationTime": "11/30/2026 13:12:54 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "10.6.1",
+      "isInstalled": true,
+      "creationTime": "11/30/2026 13:12:54 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "10.6.1",
+      "isInstalled": true,
+      "creationTime": "11/30/2026 13:12:54 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "10.6.1",
+      "isInstalled": true,
+      "creationTime": "11/30/2026 13:12:54 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "10.6.1",
+      "isInstalled": true,
+      "creationTime": "11/30/2026 13:12:54 +00:00"
+    },
+    "Volo.Abp.BlobStoring.Database": {
+      "version": "10.6.1",
+      "isInstalled": true,
+      "creationTime": "11/30/2026 13:12:54 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "ERPManagement.Application": {
+      "path": "src/ERPManagement.Application/ERPManagement.Application.abppkg",
+      "folder": "src"
+    },
+    "ERPManagement.Application.Tests": {
+      "path": "test/ERPManagement.Application.Tests/ERPManagement.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "ERPManagement.Domain.Shared": {
+      "path": "src/ERPManagement.Domain.Shared/ERPManagement.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "ERPManagement.Application.Contracts": {
+      "path": "src/ERPManagement.Application.Contracts/ERPManagement.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "ERPManagement.HttpApi": {
+      "path": "src/ERPManagement.HttpApi/ERPManagement.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "ERPManagement.HttpApi.Client": {
+      "path": "src/ERPManagement.HttpApi.Client/ERPManagement.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "ERPManagement.EntityFrameworkCore.Tests": {
+      "path": "test/ERPManagement.EntityFrameworkCore.Tests/ERPManagement.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "ERPManagement.EntityFrameworkCore": {
+      "path": "src/ERPManagement.EntityFrameworkCore/ERPManagement.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "ERPManagement.TestBase": {
+      "path": "test/ERPManagement.TestBase/ERPManagement.TestBase.abppkg",
+      "folder": "test"
+    },
+    "ERPManagement.Domain.Tests": {
+      "path": "test/ERPManagement.Domain.Tests/ERPManagement.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "ERPManagement.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/ERPManagement.HttpApi.Client.ConsoleTestApp/ERPManagement.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "ERPManagement.DbMigrator": {
+      "path": "src/ERPManagement.DbMigrator/ERPManagement.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "ERPManagement.HttpApi.Host": {
+      "path": "src/ERPManagement.HttpApi.Host/ERPManagement.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "ERPManagement.Domain": {
+      "path": "src/ERPManagement.Domain/ERPManagement.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

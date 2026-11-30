@@ -1,0 +1,20 @@
+{
+  "Culture": "en",
+  "Texts": {
+    "AppName": "ERPManagement",
+    "Menu:Home": "Home",
+    "LongWelcomeMessage": "Welcome to the application. This is a startup project based on the ABP framework. For more information visit",
+    "Welcome": "Welcome",
+    "Menu:Projects": "Projects",
+    "Projects": "Projects",
+    "CreateProject": "Create project",
+    "NoProjects": "No projects have been created yet.",
+    "Permission:Projects": "Project management",
+    "Permission:Projects.Create": "Create projects",
+    "Permission:Projects.Edit": "Edit projects",
+    "Permission:Projects.Delete": "Delete projects",
+    "Permission:Projects.ManageMembers": "Manage project members",
+    "Permission:Projects.Complete": "Complete projects",
+    "Permission:Projects.Reopen": "Reopen projects"
+  }
+}

@@ -1,0 +1,23 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/ERPManagement.Domain/ERPManagement.Domain.csproj" />
+        <Project Path="src/ERPManagement.Application/ERPManagement.Application.csproj" />
+        <Project Path="src/ERPManagement.EntityFrameworkCore/ERPManagement.EntityFrameworkCore.csproj" />
+        <Project Path="src/ERPManagement.Domain.Shared/ERPManagement.Domain.Shared.csproj" />
+        <Project Path="src/ERPManagement.Application.Contracts/ERPManagement.Application.Contracts.csproj" />
+        <Project Path="src/ERPManagement.HttpApi/ERPManagement.HttpApi.csproj" />
+        <Project Path="src/ERPManagement.HttpApi.Client/ERPManagement.HttpApi.Client.csproj" />
+        <Project Path="src/ERPManagement.HttpApi.Host/ERPManagement.HttpApi.Host.csproj" />
+        <Project Path="src/ERPManagement.DbMigrator/ERPManagement.DbMigrator.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/ERPManagement.Application.Tests/ERPManagement.Application.Tests.csproj" />
+        <Project Path="test/ERPManagement.EntityFrameworkCore.Tests/ERPManagement.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/ERPManagement.TestBase/ERPManagement.TestBase.csproj" />
+        <Project Path="test/ERPManagement.Domain.Tests/ERPManagement.Domain.Tests.csproj" />
+        <Project Path="test/ERPManagement.HttpApi.Client.ConsoleTestApp/ERPManagement.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>
