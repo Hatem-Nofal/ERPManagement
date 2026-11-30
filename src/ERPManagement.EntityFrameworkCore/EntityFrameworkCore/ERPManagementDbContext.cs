@@ -16,6 +16,7 @@ using Volo.Abp.TenantManagement;
 using Volo.Abp.TenantManagement.EntityFrameworkCore;
 using ERPManagement.Projects;
 using ERPManagement.Activities;
+using ERPManagement.Sla;
 
 namespace ERPManagement.EntityFrameworkCore;
 
@@ -34,6 +35,9 @@ public class ERPManagementDbContext :
     public DbSet<ActivityComment> ActivityComments { get; set; }
     public DbSet<ActivityHistory> ActivityHistories { get; set; }
     public DbSet<ActivityAttachment> ActivityAttachments { get; set; }
+    public DbSet<SlaPolicy> SlaPolicies { get; set; }
+    public DbSet<SlaReminderRule> SlaReminderRules { get; set; }
+    public DbSet<SlaExecutionLog> SlaExecutionLogs { get; set; }
 
 
     #region Entities from the modules
@@ -88,6 +92,7 @@ public class ERPManagementDbContext :
         builder.ConfigureBlobStoring();
         builder.ConfigureProjectManagement();
         builder.ConfigureActivityManagement();
+        builder.ConfigureSlaManagement();
 
         /* Configure your own tables/entities inside here */
 

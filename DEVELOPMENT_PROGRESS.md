@@ -28,4 +28,19 @@
 
 ## Next Phase
 
-Activity management: activities, assignments, duration/deadline calculation, comments, history, and attachments.
+SLA management: policy-management API/UI, reminder scheduling, notification outbox, and the idempotent monitoring worker.
+
+## Phase 3 — SLA Foundation
+
+- [x] Added SLA policy, reminder-rule, trigger, recipient, and execution-status domain concepts.
+- [x] Added durable execution logs with a unique activity/rule/scheduled-time idempotency constraint.
+- [x] Added the `AddSlaManagement` SQL Server migration.
+- [ ] Add policy-management application services and UI.
+- [ ] Add background monitoring and notification dispatch integration.
+
+## Frontend and dashboard increment
+
+- [x] Replaced the Projects feature shell with API-backed list/create/edit/delete operations.
+- [x] Replaced the Activities feature shell with an API-backed list.
+- [x] Added the management-dashboard aggregate API.
+- [ ] Add dashboard charts, role-specific views, and API-backed activity create/edit/delete screens.

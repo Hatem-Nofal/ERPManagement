@@ -26,4 +26,12 @@ public static class ERPManagementPermissions
         public const string Complete = Default + ".Complete";
         public const string ViewAll = Default + ".ViewAll";
     }
+    public static class SlaPolicies
+    {
+        public const string Default = GroupName + ".SlaPolicies";
+        public const string Create = Default + ".Create";
+        public const string Edit = Default + ".Edit";
+        public const string Delete = Default + ".Delete";
+        public const string Manage = Default + ".Manage";
+    }
 }

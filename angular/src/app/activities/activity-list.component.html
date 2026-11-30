@@ -1,4 +1,1 @@
-<section class="card">
-  <div class="card-header"><h5 class="mb-0">{{ '::Activities' | abpLocalization }}</h5></div>
-  <div class="card-body text-muted">{{ '::NoActivities' | abpLocalization }}</div>
-</section>
+<section class="card"><div class="card-header"><h5 class="mb-0">{{ '::Activities' | abpLocalization }}</h5></div><div class="card-body">@if (!items().length) { <div class="text-muted">{{ '::NoActivities' | abpLocalization }}</div> } @else { <div class="table-responsive"><table class="table"><thead><tr><th>Code</th><th>Name</th><th>Due</th><th>Progress</th></tr></thead><tbody>@for (item of items(); track item.id) { <tr><td>{{ item.code }}</td><td>{{ item.name }}</td><td>{{ item.dueDate | date }}</td><td>{{ item.progressPercentage }}%</td></tr>}</tbody></table></div> }</div></section>

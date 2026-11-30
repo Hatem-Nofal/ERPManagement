@@ -27,3 +27,7 @@ Until configurable calendars and holiday records are introduced with SLA configu
 ## Activity collaboration storage
 
 Comments, attachment metadata, and history are independent activity-owned records. Attachment binary data will use the installed ABP database blob provider behind an authorization-checked API; only blob metadata is part of the activity schema.
+
+## SLA idempotency
+
+The SLA execution log has a database-level unique key for activity, reminder rule, and scheduled time. This is the final protection against duplicate dispatch when a monitoring worker is retried or multiple instances run concurrently.

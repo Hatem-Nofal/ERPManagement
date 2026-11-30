@@ -26,6 +26,11 @@ public class ERPManagementPermissionDefinitionProvider : PermissionDefinitionPro
         activities.AddChild(ERPManagementPermissions.Activities.UpdateProgress, L("Permission:Activities.UpdateProgress"));
         activities.AddChild(ERPManagementPermissions.Activities.Complete, L("Permission:Activities.Complete"));
         activities.AddChild(ERPManagementPermissions.Activities.ViewAll, L("Permission:Activities.ViewAll"));
+        var sla = myGroup.AddPermission(ERPManagementPermissions.SlaPolicies.Default, L("Permission:SlaPolicies"));
+        sla.AddChild(ERPManagementPermissions.SlaPolicies.Create, L("Permission:SlaPolicies.Create"));
+        sla.AddChild(ERPManagementPermissions.SlaPolicies.Edit, L("Permission:SlaPolicies.Edit"));
+        sla.AddChild(ERPManagementPermissions.SlaPolicies.Delete, L("Permission:SlaPolicies.Delete"));
+        sla.AddChild(ERPManagementPermissions.SlaPolicies.Manage, L("Permission:SlaPolicies.Manage"));
     }
 
     private static LocalizableString L(string name)

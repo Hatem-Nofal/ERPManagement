@@ -1,11 +1,13 @@
 <section class="card">
   <div class="card-header d-flex align-items-center justify-content-between">
     <h5 class="mb-0">{{ '::Projects' | abpLocalization }}</h5>
-    <button class="btn btn-primary" type="button" disabled>
+    <button class="btn btn-primary" routerLink="/projects/new">
       <i class="fa fa-plus me-1"></i>{{ '::CreateProject' | abpLocalization }}
     </button>
   </div>
-  <div class="card-body text-muted">
-    {{ '::NoProjects' | abpLocalization }}
+  <div class="card-body">
+    @if (loading()) { <div class="text-muted">Loading…</div> }
+    @else if (!projects().length) { <div class="text-muted">{{ '::NoProjects' | abpLocalization }}</div> }
+    @else { <div class="table-responsive"><table class="table align-middle"><thead><tr><th>Code</th><th>Name</th><th>Due date</th><th></th></tr></thead><tbody>@for (project of projects(); track project.id) { <tr><td>{{ project.code }}</td><td>{{ project.name }}</td><td>{{ project.plannedEndDate | date }}</td><td class="text-end"><a class="btn btn-sm btn-light me-1" [routerLink]="['/projects', project.id, 'edit']">Edit</a><button class="btn btn-sm btn-outline-danger" (click)="remove(project)">Delete</button></td></tr> }</tbody></table></div> }
   </div>
 </section>
